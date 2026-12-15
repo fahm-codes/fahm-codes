@@ -1,0 +1,125 @@
+{
+  "username": "fahm-codes",
+  "name": "FAHMID",
+  "role": "AI & Data Engineer and Full-Stack Web Developer building intelligent systems and interactive web experiences.",
+  "location": "Dhaka, Bangladesh",
+  "avatar": {
+    "path": "assets/avatar.jpg.jpeg",
+    "crop": {
+      "left": 0.30,
+      "top": 0.14,
+      "size": 0.44
+    },
+    "bgThreshold": 192
+  },
+  "about": [
+    {
+      "message": "Building Niriksha (a Bengali land-document verification & property intelligence platform) and a voice-activated personal AI agent",
+      "date": "Today"
+    },
+    {
+      "message": "Fine-tuning local LLM workflows with Ollama and building multi-tenant portals",
+      "date": "This week"
+    },
+    {
+      "message": "Shipped BhumiStack BD GIS app, Fahm OCR, and an interactive 3D Machine Learning web presentation",
+      "date": "Last month"
+    },
+    {
+      "message": "Started B.Sc. in Software Engineering at Daffodil International University & began full-stack development",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    "Python",
+    "JavaScript",
+    "TypeScript",
+    "Java",
+    "React",
+    "Next.js",
+    "Node.js",
+    "Three.js",
+    "Tailwind CSS",
+    "SQL",
+    "MongoDB",
+    "Pandas",
+    "Git",
+    "Docker",
+    "Ollama",
+    "Linux"
+  ],
+  "projects": [
+    {
+      "name": "niriksha",
+      "url": "https://github.com/fahm-codes/niriksha",
+      "description": "Bengali land-document verification and property intelligence platform with offline OCR and price estimation.",
+      "language": "Python",
+      "tags": ["OCR", "AI", "PropertyTech"]
+    },
+    {
+      "name": "BhumiStack-BD",
+      "url": "https://github.com/fahm-codes/BhumiStack-BD",
+      "description": "Single-file Bangladesh GIS and property intelligence web application inspired by Landstack UK.",
+      "language": "JavaScript",
+      "tags": ["GIS", "Maps", "WebApp"]
+    },
+    {
+      "name": "Fahm-OCR",
+      "url": "https://github.com/fahm-codes/Fahm-OCR",
+      "description": "Offline Bengali handwritten OCR engine designed to extract text from historical land deeds and letters.",
+      "language": "Python",
+      "tags": ["Computer-Vision", "OCR", "Bengali-NLP"]
+    },
+    {
+      "name": "JEMS",
+      "url": "https://github.com/fahm-codes/JEMS",
+      "description": "Interactive English learning web app featuring 150 Q&A flashcards, scenario SVGs, and voice playback.",
+      "language": "JavaScript",
+      "tags": ["EdTech", "Web-Audio", "SVG"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "handle": "@fahm.codes",
+      "url": "https://instagram.com/fahm.codes",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "handle": "fahm-codes",
+      "url": "https://github.com/fahm-codes",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "fahmidsunnydz",
+      "url": "https://linkedin.com/in/fahmidsunnydz",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "fahmidhasansunny3@gmail.com",
+      "url": "mailto:fahmidhasansunny3@gmail.com",
+      "icon": "email"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#F2FBF6",
+      "border": "#CBE6D8",
+      "text": "#0B1E14",
+      "secondaryText": "#557666",
+      "squares": ["#DCEEE4", "#A7E8C9", "#47D19A", "#059669", "#065F46"],
+      "portraitShades": ["#A7E8C9", "#74DDB0", "#47D19A", "#10B981", "#059669", "#047857", "#064E3B"]
+    },
+    "dark": {
+      "card": "#09140F",
+      "border": "#192F24",
+      "text": "#F2FBF6",
+      "secondaryText": "#89A899",
+      "squares": ["#0E231A", "#084C37", "#047E58", "#10B981", "#52EAB2"],
+      "portraitShades": ["#084C37", "#066649", "#047E58", "#059669", "#10B981", "#34D399", "#6EE7B7"]
+    }
+  }
+}
